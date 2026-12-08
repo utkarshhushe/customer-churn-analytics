@@ -1,5 +1,7 @@
 # Customer Churn Analytics
 
+**Portfolio developer / contributor: Utkarsh Hushe** — AI-assisted extensions to the upstream project; original authorship and license retained.
+
 A telecom customer retention portfolio project extending the original Streamlit GUI with a reproducible machine learning pipeline and business analytics.
 
 ## Features
