@@ -34,5 +34,4 @@ The bundled telecom dataset comes from the upstream repository. Nine selected se
 ## Limitations
 Holdout metrics are exploratory, not an independent external validation. Probabilities are not calibrated. Risk bands (below 40%, 40–70%, and at least 70%) and retention suggestions are illustrative business rules, not proven interventions. Dataset provenance and suitability should be verified before production use.
 
-## Attribution
-Forked from [LoyceMumbua/Embedding-Customer-Churn-Prediction-Models-into-Streamlit-GUI](https://github.com/LoyceMumbua/Embedding-Customer-Churn-Prediction-Models-into-Streamlit-GUI). Original MIT license and copyright retained. Portfolio extensions developed with AI assistance.
+
