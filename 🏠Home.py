@@ -5,6 +5,7 @@ from src.churn import load_data, train_models, explain, risk_band, recommendatio
 
 st.set_page_config(page_title="Customer Churn Analytics", page_icon="📊", layout="wide")
 st.title("Customer Churn Analytics")
+st.caption("Portfolio contributor: Utkarsh Hushe | AI-assisted extension")
 st.caption("Telecom retention | Machine learning and business intelligence")
 
 @st.cache_data
